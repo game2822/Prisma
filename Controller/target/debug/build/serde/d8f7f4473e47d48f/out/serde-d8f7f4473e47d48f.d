@@ -1,0 +1,14 @@
+/home/game28/Projects/Perso/Dev/Theatre/Prisma/Controller/target/debug/build/serde/d8f7f4473e47d48f/out/serde-d8f7f4473e47d48f.d: /home/game28/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/lib.rs /home/game28/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/integer128.rs /home/game28/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/mod.rs /home/game28/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/de.rs /home/game28/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/ser.rs /home/game28/Projects/Perso/Dev/Theatre/Prisma/Controller/target/debug/build/serde/c4cd4b705c31e5be/out/private.rs
+
+/home/game28/Projects/Perso/Dev/Theatre/Prisma/Controller/target/debug/build/serde/d8f7f4473e47d48f/out/libserde-d8f7f4473e47d48f.rlib: /home/game28/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/lib.rs /home/game28/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/integer128.rs /home/game28/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/mod.rs /home/game28/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/de.rs /home/game28/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/ser.rs /home/game28/Projects/Perso/Dev/Theatre/Prisma/Controller/target/debug/build/serde/c4cd4b705c31e5be/out/private.rs
+
+/home/game28/Projects/Perso/Dev/Theatre/Prisma/Controller/target/debug/build/serde/d8f7f4473e47d48f/out/libserde-d8f7f4473e47d48f.rmeta: /home/game28/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/lib.rs /home/game28/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/integer128.rs /home/game28/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/mod.rs /home/game28/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/de.rs /home/game28/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/ser.rs /home/game28/Projects/Perso/Dev/Theatre/Prisma/Controller/target/debug/build/serde/c4cd4b705c31e5be/out/private.rs
+
+/home/game28/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/lib.rs:
+/home/game28/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/integer128.rs:
+/home/game28/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/mod.rs:
+/home/game28/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/de.rs:
+/home/game28/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/ser.rs:
+/home/game28/Projects/Perso/Dev/Theatre/Prisma/Controller/target/debug/build/serde/c4cd4b705c31e5be/out/private.rs:
+
+# env-dep:OUT_DIR=/home/game28/Projects/Perso/Dev/Theatre/Prisma/Controller/target/debug/build/serde/c4cd4b705c31e5be/out

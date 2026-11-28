@@ -1,0 +1,11 @@
+/home/game28/Projects/Perso/Dev/Theatre/Prisma/Controller/target/debug/build/zbus_xml/cb489357c8f7e2c4/out/zbus_xml-cb489357c8f7e2c4.d: /home/game28/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus_xml-5.2.1/src/lib.rs /home/game28/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus_xml-5.2.1/src/error.rs /home/game28/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus_xml-5.2.1/src/xml.rs /home/game28/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus_xml-5.2.1/src/telepathy.rs /home/game28/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus_xml-5.2.1/src/../README.md
+
+/home/game28/Projects/Perso/Dev/Theatre/Prisma/Controller/target/debug/build/zbus_xml/cb489357c8f7e2c4/out/libzbus_xml-cb489357c8f7e2c4.rlib: /home/game28/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus_xml-5.2.1/src/lib.rs /home/game28/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus_xml-5.2.1/src/error.rs /home/game28/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus_xml-5.2.1/src/xml.rs /home/game28/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus_xml-5.2.1/src/telepathy.rs /home/game28/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus_xml-5.2.1/src/../README.md
+
+/home/game28/Projects/Perso/Dev/Theatre/Prisma/Controller/target/debug/build/zbus_xml/cb489357c8f7e2c4/out/libzbus_xml-cb489357c8f7e2c4.rmeta: /home/game28/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus_xml-5.2.1/src/lib.rs /home/game28/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus_xml-5.2.1/src/error.rs /home/game28/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus_xml-5.2.1/src/xml.rs /home/game28/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus_xml-5.2.1/src/telepathy.rs /home/game28/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus_xml-5.2.1/src/../README.md
+
+/home/game28/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus_xml-5.2.1/src/lib.rs:
+/home/game28/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus_xml-5.2.1/src/error.rs:
+/home/game28/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus_xml-5.2.1/src/xml.rs:
+/home/game28/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus_xml-5.2.1/src/telepathy.rs:
+/home/game28/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus_xml-5.2.1/src/../README.md:

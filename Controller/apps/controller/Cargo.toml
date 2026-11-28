@@ -1,0 +1,15 @@
+[package]
+name = "prisma-controller"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "prisma-controller"
+path = "src/main.rs"
+
+[dependencies]
+gpui.workspace = true
+gpui_platform.workspace = true
+prisma-controller-core = { path = "../../crates/controller-core" }
+tracing-subscriber.workspace = true

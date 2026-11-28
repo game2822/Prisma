@@ -1,0 +1,18 @@
+[package]
+name = "prisma-node-ui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "prisma-node-ui"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+gpui.workspace = true
+gpui_platform.workspace = true
+prisma-node-core = { path = "../../crates/node-core" }
+tracing.workspace = true
+tracing-subscriber.workspace = true
+zbus = "=5.19.0"
